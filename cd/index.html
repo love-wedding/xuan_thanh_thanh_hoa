@@ -12276,6 +12276,23 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
             animation-delay: 4s, 2.5s
         }
     </style>
+
+      <script>
+            (function () {
+                const params = new URLSearchParams(window.location.search);
+                const guest = params.get("guest");
+
+                if (guest) {
+                    const text = decodeURIComponent(guest) + "<br>";
+
+                    const el1 = document.querySelector("#HEADLINE15 h3");
+                    if (el1) el1.innerHTML = text;
+
+                    const el2 = document.querySelector("#HEADLINE84 h3");
+                    if (el2) el2.innerHTML = text;
+                }
+            })();
+    </script>
 </body>
 
 </html><!--Publish time: Tue, 02 Sep 2025 02:21:08 GMT--><!--LadiPage build time: Fri, 29 Aug 2025 04:01:50 GMT-->
